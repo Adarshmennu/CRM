@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+ <suite thread-count="2" parallel="tests" name="Suite">
+  <test   name="TestRunner-Chrome">
+  <parameter name="browser" value="chrome"/>
+  
+    <classes>
+      <class name="comcast.crm.orgTest.CreateOrganizationTest"/>
+      
+    </classes>
+  </test>
+  
+   
+  <test   name="Testrunner-firefox">
+  <parameter name="browser" value="firefox"/>
+    <classes>
+       
+      <class name="comcast.crm.contactTest.CreateContactTest"/>
+    </classes>
+  </test> <!-- Test -->
+</suite> <!-- Suite -->

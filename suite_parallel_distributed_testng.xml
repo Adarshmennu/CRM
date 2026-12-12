@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+ <suite thread-count="2" parallel="tests" name="Suite">
+  <test   name="Test-1">
+    <classes>
+      <class name="comcast.crm.orgTest.CreateOrganizationTest"/>
+     </classes>
+  </test>
+  
+  <test   name="Test-2">
+    <classes>
+       <class name="comcast.crm.contactTest.CreateContactTest"/>
+    </classes>
+  </test> <!-- Test -->
+</suite> <!-- Suite -->

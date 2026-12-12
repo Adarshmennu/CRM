@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+ <suite name="Suite">
+<groups>
+
+		<run>
+			<include name="regretionTest"></include>
+		</run>
+	</groups>
+  <test thread-count="5" name="Test">
+    <classes>
+      <class name="comcast.crm.orgTest.CreateOrganizationTest">
+      <methods>
+      <include name="orgwithindustruytest"></include>
+      </methods>
+       </class> 
+      <class name="comcast.crm.contactTest.CreateContactTest">
+      <methods>
+      <include name="createcontestwithorg"></include>
+      </methods>
+      </class> 
+    </classes>
+  </test> <!-- Test -->
+</suite> <!-- Suite -->
